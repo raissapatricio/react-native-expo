@@ -11,7 +11,7 @@ export default function App() {
             uri: 'https://reactnative.dev/img/tiny_logo.png',
           }}
         />
-        <Text style={styles.textLogo}>APP Legal</Text>
+        <Text style={styles.textLogo}>Main DPS</Text>
       </View>
 
       <View style={styles.box2}>
@@ -20,22 +20,18 @@ export default function App() {
       <View style={styles.cardUser}>
         <Image
           style={styles.userAvatar}
-          source={{
-            uri: 'https://i.pinimg.com/236x/16/b0/6b/16b06bae6601e109f743cebfa07a5c71.jpg',
-          }}
+          source={'https://static.wikia.nocookie.net/gensin-impact/images/9/98/Varka_Icon.png/revision/latest/scale-to-width-down/250?cb=20260119061922'}
         />
         <View style={styles.userInfo}>
-          <Text style={styles.userName}>Raiden Shogun</Text>
-          <Text style={styles.userEmail}>raiden.shogun@example.com</Text>
+          <Text style={styles.userName}>Varka</Text>
+          <Text style={styles.userEmail}>varka@example.com</Text>
         </View>
       </View>
 
       <View style={styles.cardUser}>
         <Image
           style={styles.userAvatar}
-          source={{
-            uri: 'https://i.pinimg.com/564x/a3/70/e4/a370e4b41f99752c70dd1bc5df948e3d.jpg',
-          }}
+          source={'https://static.wikia.nocookie.net/gensin-impact/images/a/af/Flins_Icon.png/revision/latest/scale-to-width-down/250?cb=20250910175819'}
         />
         <View style={styles.userInfo}>
           <Text style={styles.userName}>Flins</Text>
@@ -46,13 +42,33 @@ export default function App() {
         <View style={styles.cardUser}>
         <Image
           style={styles.userAvatar}
-          source={{
-            uri: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0s9GBYf1q511Ye1L9wa5Im3TO8n6uxfoVTNMRoVWvpSNSNeMCY7HBLur5&s=10',
-          }}
+          source={'https://static.wikia.nocookie.net/gensin-impact/images/d/d3/Xianyun_Icon.png/revision/latest/scale-to-width-down/250?cb=20240131020302'}
         />
         <View style={styles.userInfo}>
           <Text style={styles.userName}>Xianyun</Text>
           <Text style={styles.userEmail}>xianyun@example.com</Text>
+        </View>
+      </View>
+
+            <View style={styles.cardUser}>
+        <Image
+          style={styles.userAvatar}
+          source={'https://static.wikia.nocookie.net/gensin-impact/images/d/da/Mavuika_Icon.png/revision/latest/scale-to-width-down/250?cb=20250101070636'}
+        />
+        <View style={styles.userInfo}>
+          <Text style={styles.userName}>Mavuika</Text>
+          <Text style={styles.userEmail}>mavuika.pyro@example.com</Text>
+        </View>
+      </View>
+
+                  <View style={styles.cardUser}>
+        <Image
+          style={styles.userAvatar}
+          source={'https://preview.redd.it/zibai-and-illuga-icons-via-kuroo-nyx-v0-yzx01sbm2z4g1.jpg?width=256&format=pjpg&auto=webp&s=837eb13d254c8587a7c02171ae8f008f3ea3ad79'}
+        />
+        <View style={styles.userInfo}>
+          <Text style={styles.userName}>Zibai</Text>
+          <Text style={styles.userEmail}>zibai.moon@example.com</Text>
         </View>
       </View>
       </View>
@@ -70,13 +86,13 @@ const styles = StyleSheet.create({
     height: 100,
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#764fb4',
+    backgroundColor: '#01171a',
     padding: 20,
     gap: 20
   },
   box2: {
     flex: 1,
-    backgroundColor: '#b6a7ce'
+    backgroundColor: '#cfc7ae'
   },
   tinyLogo: {
     width: 60,
