@@ -1,7 +1,7 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View, Image } from 'react-native';
 
-export default function App() {
+export default function ContactScreen() {
   return (
     <View style={styles.container}>
       <View style={styles.box}>
@@ -11,7 +11,7 @@ export default function App() {
             uri: 'https://reactnative.dev/img/tiny_logo.png',
           }}
         />
-        <Text style={styles.textLogo}>Main DPS</Text>
+        <Text style={styles.textLogo}>Contato</Text>
       </View>
 
       <View style={styles.box2}>
