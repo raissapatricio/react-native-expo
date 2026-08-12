@@ -1,17 +1,21 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View, Image } from 'react-native';
+import FontAwesome5 from '@expo/vector-icons/FontAwesome5'
+import { useRouter } from 'expo-router'
 
 export default function ContactScreen() {
+
+  const router = useRouter()
+
   return (
     <View style={styles.container}>
       <View style={styles.box}>
         <Image
           style={styles.tinyLogo}
-          source={{
-            uri: 'https://reactnative.dev/img/tiny_logo.png',
-          }}
+          source={'https://static.wikia.nocookie.net/gensin-impact/images/e/e8/System_Miliastra_Wonderland.png/revision/latest?cb=20251027020210'}
         />
         <Text style={styles.textLogo}>Contato</Text>
+          <FontAwesome5 style={styles.iconHome} name="home" size={24} color="#FFF" onPress={() => router.push('/')} />
       </View>
 
       <View style={styles.box2}>
@@ -77,6 +81,7 @@ export default function ContactScreen() {
   );
 }
 
+
 const styles = StyleSheet.create({
   container: {
     flex: 1,
@@ -137,5 +142,8 @@ const styles = StyleSheet.create({
   userEmail: {
     fontSize: 14,
     color: '#666',
+  },
+  iconUser:{
+    marginLeft: 'auto',
   }
 });
