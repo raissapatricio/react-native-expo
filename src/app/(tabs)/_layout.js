@@ -1,5 +1,6 @@
 import { Tabs } from 'expo-router'
 import FontAwesome5 from '@expo/vector-icons/FontAwesome5'
+import Ionicons from '@expo/vector-icons/Ionicons';
 
 export default function Layout() {
   return (
@@ -30,6 +31,10 @@ export default function Layout() {
         <Tabs.Screen name="contact" options={{ 
             tabBarLabel: 'Contato', 
             tabBarIcon: ({ color }) => <FontAwesome5 name="user-plus" size={20} color={color} />
+        }} />
+         <Tabs.Screen name="settings" options={{ 
+            tabBarLabel: 'Settings', 
+            tabBarIcon: ({ color }) => <Ionicons name="settings-sharp" size={24} color="black" />
         }} />
     </Tabs>
   )
